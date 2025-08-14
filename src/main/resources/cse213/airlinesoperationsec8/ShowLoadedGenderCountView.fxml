@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.airlinesoperationsec8.ShowLoadedGenderCountViewController">
+   <children>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="68.0" layoutY="41.0" prefHeight="17.0" prefWidth="479.0" text="Gender Count Among Filtered Passengers from Table" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="179.0" layoutY="102.0" prefHeight="17.0" prefWidth="82.0" text="Male Count :" />
+      <Label fx:id="maleCountLabel" layoutX="318.0" layoutY="102.0" prefHeight="17.0" prefWidth="82.0" style="-fx-background-color: aqua;" />
+      <Label layoutX="179.0" layoutY="148.0" prefHeight="17.0" prefWidth="82.0" text="Female Count :" />
+      <Label fx:id="femaleCountLabel" layoutX="318.0" layoutY="148.0" prefHeight="17.0" prefWidth="82.0" style="-fx-background-color: aqua;" />
+      <Label layoutX="179.0" layoutY="192.0" prefHeight="17.0" prefWidth="82.0" text="Trans Count :" />
+      <Label fx:id="transCountLabel" layoutX="318.0" layoutY="192.0" prefHeight="17.0" prefWidth="82.0" style="-fx-background-color: aqua;" />
+      <Button layoutX="495.0" layoutY="344.0" mnemonicParsing="false" onAction="#goBackButtonOnAction" text="Go Back" />
+   </children>
+</AnchorPane>
